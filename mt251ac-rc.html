@@ -32,12 +32,23 @@
     color:#fff;
     padding:18px 28px;
   }
-  .marca{
-    font-size:30px;
+  .marca-wrap{
+    display:flex;
+    align-items:center;
+    gap:14px;
+  }
+  .atmo-tag{
+    font-size:22px;
     font-weight:800;
     letter-spacing:1px;
+    border:2px solid #fff;
+    border-radius:4px;
+    padding:2px 10px;
   }
-  .marca span{color:var(--rojo);}
+  .logo-blackweld{
+    height:26px;
+    width:auto;
+  }
   .modelo{
     font-size:24px;
     font-weight:700;
@@ -60,22 +71,22 @@
     gap:24px;
     padding:24px 28px;
   }
-  .placeholder-img{
-    border:2px dashed var(--gris-borde);
-    background:var(--gris-claro);
+  .foto-box{
+    border:1px solid var(--gris-borde);
+    background:#fff;
     border-radius:6px;
     min-height:220px;
     display:flex;
-    flex-direction:column;
     align-items:center;
     justify-content:center;
-    color:#888;
-    font-size:13px;
-    text-align:center;
-    padding:12px;
-    gap:8px;
+    padding:10px;
   }
-  .placeholder-img svg{width:36px;height:36px;opacity:.5;}
+  .foto-box img{
+    max-width:100%;
+    max-height:320px;
+    object-fit:contain;
+  }
+  .foto-accesorios img{max-height:280px;}
   table.specs{
     width:100%;
     border-collapse:collapse;
@@ -151,7 +162,7 @@
   @media (max-width:640px){
     .contenido{grid-template-columns:1fr;}
     .modelo{font-size:18px;}
-    .marca{font-size:24px;}
+    .atmo-tag{font-size:18px;}
   }
 </style>
 </head>
@@ -159,7 +170,10 @@
 <div class="hoja">
 
   <header class="top">
-    <div class="marca">ATMO<span>·</span>BlackWeld</div>
+    <div class="marca-wrap">
+      <span class="atmo-tag">ATMO</span>
+      <img src="img/blackweld-logo.png" alt="BlackWeld" class="logo-blackweld">
+    </div>
     <div class="modelo">MT251AC-RC</div>
   </header>
 
@@ -169,11 +183,8 @@
   </div>
 
   <div class="contenido">
-    <div>
-      <div class="placeholder-img">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 3l-1.5 2H4a2 2 0 00-2 2v11a2 2 0 002 2h16a2 2 0 002-2V7a2 2 0 00-2-2h-3.5L15 3H9zm3 5a5 5 0 110 10 5 5 0 010-10z"/></svg>
-        Foto máquina MT251AC-RC<br>(pendiente de cargar)
-      </div>
+    <div class="foto-box">
+      <img src="img/mt251ac-rc-maquina.jpg" alt="Máquina de soldar TIG MT251AC-RC">
     </div>
 
     <div>
@@ -204,15 +215,14 @@
   </div>
 
   <div class="contenido" style="grid-template-columns:1fr;">
-    <div class="placeholder-img">
-      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 3l-1.5 2H4a2 2 0 00-2 2v11a2 2 0 002 2h16a2 2 0 002-2V7a2 2 0 00-2-2h-3.5L15 3H9zm3 5a5 5 0 110 10 5 5 0 010-10z"/></svg>
-      Foto de accesorios (pistola, pinza tierra, pedal TIG)<br>(pendiente de cargar)
+    <div class="foto-box foto-accesorios">
+      <img src="img/mt251ac-rc-accesorios.jpg" alt="Accesorios: pistola WP18, pinza de tierra, porta electrodo y pedal TIG">
     </div>
   </div>
 
   <footer>
     <div class="empresa">ATMO</div>
-    Dirección: (pendiente)<br>
+    Arturo Prat 2695, San Miguel, Santiago<br>
     Teléfono: (pendiente)<br>
     <a href="mailto:ventasatmo.cl@gmail.com">ventasatmo.cl@gmail.com</a> · www.atmo.cl (pendiente)
   </footer>
