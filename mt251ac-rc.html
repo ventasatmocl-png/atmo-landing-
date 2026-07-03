@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MT251AC-RC | Atmo - Máquina TIG AC/DC</title>
+<style>
+  :root{
+    --negro:#1a1a1a;
+    --rojo:#c1272d;
+    --gris-claro:#f2f2f2;
+    --gris-borde:#d9d9d9;
+    --texto:#222;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:'Segoe UI', Arial, sans-serif;
+    color:var(--texto);
+    background:#fff;
+  }
+  .hoja{
+    max-width:900px;
+    margin:0 auto;
+    border:1px solid var(--gris-borde);
+  }
+  header.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--negro);
+    color:#fff;
+    padding:18px 28px;
+  }
+  .marca{
+    font-size:30px;
+    font-weight:800;
+    letter-spacing:1px;
+  }
+  .marca span{color:var(--rojo);}
+  .modelo{
+    font-size:24px;
+    font-weight:700;
+    text-align:right;
+  }
+  .subbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:var(--rojo);
+    color:#fff;
+    padding:8px 28px;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:.5px;
+  }
+  .contenido{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+    padding:24px 28px;
+  }
+  .placeholder-img{
+    border:2px dashed var(--gris-borde);
+    background:var(--gris-claro);
+    border-radius:6px;
+    min-height:220px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    color:#888;
+    font-size:13px;
+    text-align:center;
+    padding:12px;
+    gap:8px;
+  }
+  .placeholder-img svg{width:36px;height:36px;opacity:.5;}
+  table.specs{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+  }
+  table.specs caption{
+    background:var(--negro);
+    color:#fff;
+    font-weight:700;
+    padding:8px;
+    caption-side:top;
+    text-align:center;
+    letter-spacing:.5px;
+  }
+  table.specs td{
+    border:1px solid var(--gris-borde);
+    padding:8px 10px;
+  }
+  table.specs tr td:first-child{
+    background:var(--gris-claro);
+    font-weight:600;
+    width:65%;
+  }
+  table.specs tr td:last-child{
+    text-align:center;
+    font-weight:700;
+  }
+  h2.caract-titulo{
+    font-size:15px;
+    letter-spacing:.5px;
+    border-bottom:2px solid var(--rojo);
+    display:inline-block;
+    padding-bottom:4px;
+    margin:24px 0 12px;
+  }
+  .caracteristicas{
+    padding:0 28px 8px;
+  }
+  .caracteristicas ul{
+    margin:0;
+    padding-left:18px;
+    font-size:13.5px;
+    line-height:1.55;
+  }
+  .caracteristicas li{margin-bottom:10px;}
+  .accesorios-col{
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+  footer{
+    text-align:center;
+    font-size:13px;
+    padding:20px 28px 26px;
+    border-top:1px solid var(--gris-borde);
+    color:#444;
+    line-height:1.6;
+  }
+  footer .empresa{
+    font-weight:700;
+    color:var(--negro);
+  }
+  footer a{color:var(--rojo); text-decoration:none;}
+  .garantia{
+    display:inline-block;
+    margin-top:10px;
+    background:var(--negro);
+    color:#fff;
+    font-size:12px;
+    padding:4px 10px;
+    border-radius:3px;
+  }
+  @media (max-width:640px){
+    .contenido{grid-template-columns:1fr;}
+    .modelo{font-size:18px;}
+    .marca{font-size:24px;}
+  }
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <header class="top">
+    <div class="marca">ATMO<span>·</span>BlackWeld</div>
+    <div class="modelo">MT251AC-RC</div>
+  </header>
+
+  <div class="subbar">
+    <span>DISTRIBUIDOR OFICIAL BLACKWELD</span>
+    <span>MÁQUINA TIG AC/DC</span>
+  </div>
+
+  <div class="contenido">
+    <div>
+      <div class="placeholder-img">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 3l-1.5 2H4a2 2 0 00-2 2v11a2 2 0 002 2h16a2 2 0 002-2V7a2 2 0 00-2-2h-3.5L15 3H9zm3 5a5 5 0 110 10 5 5 0 010-10z"/></svg>
+        Foto máquina MT251AC-RC<br>(pendiente de cargar)
+      </div>
+    </div>
+
+    <div>
+      <table class="specs">
+        <caption>ESPECIFICACIONES TÉCNICAS MT251AC-RC</caption>
+        <tr><td>VOLTAJE DE ENTRADA (V)</td><td>380V +/- 15%</td></tr>
+        <tr><td>FRECUENCIA (Hz)</td><td>50/60Hz</td></tr>
+        <tr><td>CORRIENTE DE SALIDA (A)</td><td>10-250</td></tr>
+        <tr><td>CICLO DE TRABAJO</td><td>60%</td></tr>
+        <tr><td>VOLTAJE AL VACÍO (VOLT)</td><td>56V</td></tr>
+        <tr><td>EFICIENCIA (%)</td><td>85%</td></tr>
+        <tr><td>GRADO DE PROTECCIÓN DE LA CUBIERTA</td><td>IP21</td></tr>
+        <tr><td>CORRIENTE NOMINAL DE ENTRADA (A)</td><td>12.7</td></tr>
+        <tr><td>FACTOR DE PODER</td><td>0.93</td></tr>
+        <tr><td>CLASE DE AISLAMIENTO</td><td>F</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="caracteristicas">
+    <h2 class="caract-titulo">CARACTERÍSTICAS</h2>
+    <ul>
+      <li>La MT251AC-RC se distingue por ser un equipo que integra en su robusta estructura un recirculador de agua refrigerado (imprescindible para trabajo continuo con altas temperaturas) y un práctico carro porta-cilindro, lo que facilita el desplazamiento por el taller.</li>
+      <li>Especializada para el proceso TIG en corriente AC/DC, ofrece un rendimiento óptimo en aluminio, así como en acero inoxidable y otros metales. El equipo cuenta con una avanzada rampa de programación, que permite al operario controlar con precisión los tiempos de subida y bajada de corriente, evitando defectos en el inicio y fin del cordón de soldadura.</li>
+      <li>Incluye: Pistola WP18 + Kit de Insumos, Carro porta Cilindro, Recirculador de Agua, Kit Prensa T/Tierra y Kit Porta Elect, Pedal TIG, 2 Cadenas, Manual.</li>
+    </ul>
+    <span class="garantia">Garantía 1 Año</span>
+  </div>
+
+  <div class="contenido" style="grid-template-columns:1fr;">
+    <div class="placeholder-img">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 3l-1.5 2H4a2 2 0 00-2 2v11a2 2 0 002 2h16a2 2 0 002-2V7a2 2 0 00-2-2h-3.5L15 3H9zm3 5a5 5 0 110 10 5 5 0 010-10z"/></svg>
+      Foto de accesorios (pistola, pinza tierra, pedal TIG)<br>(pendiente de cargar)
+    </div>
+  </div>
+
+  <footer>
+    <div class="empresa">ATMO</div>
+    Dirección: (pendiente)<br>
+    Teléfono: (pendiente)<br>
+    <a href="mailto:ventasatmo.cl@gmail.com">ventasatmo.cl@gmail.com</a> · www.atmo.cl (pendiente)
+  </footer>
+
+</div>
+</body>
+</html>
